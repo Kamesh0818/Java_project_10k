@@ -53,6 +53,7 @@ public class scannerclass {
 		
 		boolean YrN=sc.nextBoolean();
 		System.out.println("Are you Graduate: "+YrN);
+	
 				
 	}
 
