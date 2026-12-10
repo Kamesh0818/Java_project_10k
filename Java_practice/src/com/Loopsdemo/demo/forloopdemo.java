@@ -56,7 +56,7 @@ public class forloopdemo {
 				}
 				
 			}
-			System.out.println(" ");  // this is for nextline
+			System.out.println();  // this is for nextline
 		}
 	}
 }
