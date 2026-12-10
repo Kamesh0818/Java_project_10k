@@ -35,7 +35,7 @@ public class forloopdemo {
 		{
 			System.out.print("*");
 		}
-		System.out.println("");
+		System.out.println(" ");
 		}
 	}
 }
